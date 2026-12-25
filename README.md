@@ -1,4 +1,4 @@
-# Olist_Ecommerce_Analytics
+# Olist Ecommerce Analytics
 An end-to-end analysis of the Olist Brazilian e-commerce dataset (about 100,000 orders, 2016 to 2018). Data is loaded into PostgreSQL, cleaned in layers, modelled as a star schema, analysed with SQL and presented in a 2-page Power BI dashboard.
 
 **Tools:** PostgreSQL, SQL (CTEs, window functions), Power BI, DAX
